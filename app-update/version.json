@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "apkUrl": "https://raw.githubusercontent.com/tghgxi2026-cloud/countdown-music-update/main/app-update/app-12.apk.b64",
-  "apkSha256": "8fb2a5126f765ad68b353b32cf439c3d50b6bcd0bfcb13affa6c6854a07e674a",
-  "notes": "歌词时机收回来了 更新也改成每次打开App都自己查 不用再等推送",
+  "versionCode": 13,
+  "versionName": "2.2",
+  "apkUrl": "https://raw.githubusercontent.com/tghgxi2026-cloud/countdown-music-update/main/app-update/app-13.apk.b64",
+  "apkSha256": "b3a43a4357f4fbdcd7daeb48debb9d5e92cca6e971e17bdbc46a58dbdf3cbf2c",
+  "notes": "小组件背景会跟着每首歌的封面颜色自动变 歌词颜色也跟着变 切歌时颜色慢慢过渡",
   "announcement": "",
   "presetDays": []
 }
