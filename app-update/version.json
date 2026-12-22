@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://raw.githubusercontent.com/tghgxi2026-cloud/countdown-music-update/main/app-update/app-7.apk.b64",
-  "apkSha256": "23a02c18f1037e207389ba02290de6c31092bf97c0a144184abc2ffcf4aa6dcb",
-  "notes": "日子可以每年阳历或者每年农历自动重复了 农历生日会自动算每年的阳历日子 还可以置顶和取消置顶",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://raw.githubusercontent.com/tghgxi2026-cloud/countdown-music-update/main/app-update/app-8.apk.b64",
+  "apkSha256": "1162ceb5bd482b8941d34b62dce38a32abdb32ee141d91d76868bf053e623eb0",
+  "notes": "修了一首歌放完小组件不跟下一首的问题 还加了歌词显示 歌词会跟着唱到哪句显示哪句",
   "announcement": "",
   "presetDays": []
 }
