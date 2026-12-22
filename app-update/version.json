@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://raw.githubusercontent.com/tghgxi2026-cloud/countdown-music-update/main/app-update/app-9.apk.b64",
-  "apkSha256": "6a058333ed7e2d27d1afd7f1f1a5e513d3b0c21952029a642c5eb3622093d50d",
-  "notes": "长歌词完整显示了 会自动换行缩小字 不再截断 歌词按专辑和时长精确匹配同一首 不拿错版本",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://raw.githubusercontent.com/tghgxi2026-cloud/countdown-music-update/main/app-update/app-10.apk.b64",
+  "apkSha256": "997f8edf7ec786169920596229ef0089e41977627b977e9319d2552a4c641fa2",
+  "notes": "歌词换句有淡入上滑动画了 还提前半秒显示 跟唱得更紧 不再慢半拍",
   "announcement": "",
   "presetDays": []
 }
