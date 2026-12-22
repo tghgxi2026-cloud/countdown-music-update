@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "apkUrl": "https://raw.githubusercontent.com/tghgxi2026-cloud/countdown-music-update/main/app-update/app-11.apk.b64",
-  "apkSha256": "b82063fa758b32e34cac42268323c99bfef588b968983fae19f3fee8306cc906",
-  "notes": "歌词提前太多了 收回来一点 现在等唱完这句再换下一句",
+  "versionCode": 12,
+  "versionName": "2.1",
+  "apkUrl": "https://raw.githubusercontent.com/tghgxi2026-cloud/countdown-music-update/main/app-update/app-12.apk.b64",
+  "apkSha256": "8fb2a5126f765ad68b353b32cf439c3d50b6bcd0bfcb13affa6c6854a07e674a",
+  "notes": "歌词时机收回来了 更新也改成每次打开App都自己查 不用再等推送",
   "announcement": "",
   "presetDays": []
 }
