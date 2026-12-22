@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "apkUrl": "https://raw.githubusercontent.com/tghgxi2026-cloud/countdown-music-update/main/app-update/app-14.apk.b64",
-  "apkSha256": "eacf5328b32c8b8698830de233479f1b9d1b732aeb3bd4c8601ede6b2f10a9d7",
-  "notes": "小组件背景会跟着每首歌的封面颜色自动变 歌词和倒数日的字都保证看得清 切歌时颜色慢慢过渡",
+  "versionCode": 15,
+  "versionName": "2.4",
+  "apkUrl": "https://raw.githubusercontent.com/tghgxi2026-cloud/countdown-music-update/main/app-update/app-15.apk.b64",
+  "apkSha256": "af22f5493a9796ba58a2d6b7a1864153aba99262f796d2e5a9a74576936f6219",
+  "notes": "背景跟着每首歌封面颜色自动变 倒数日文字颜色可以自己拖滑杆随便调 也可以跟随歌曲",
   "announcement": "",
   "presetDays": []
 }
