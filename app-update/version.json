@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://raw.githubusercontent.com/tghgxi2026-cloud/countdown-music-update/main/app-update/app-8.apk.b64",
-  "apkSha256": "1162ceb5bd482b8941d34b62dce38a32abdb32ee141d91d76868bf053e623eb0",
-  "notes": "修了一首歌放完小组件不跟下一首的问题 还加了歌词显示 歌词会跟着唱到哪句显示哪句",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://raw.githubusercontent.com/tghgxi2026-cloud/countdown-music-update/main/app-update/app-9.apk.b64",
+  "apkSha256": "6a058333ed7e2d27d1afd7f1f1a5e513d3b0c21952029a642c5eb3622093d50d",
+  "notes": "长歌词完整显示了 会自动换行缩小字 不再截断 歌词按专辑和时长精确匹配同一首 不拿错版本",
   "announcement": "",
   "presetDays": []
 }
