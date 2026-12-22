@@ -1,0 +1,9 @@
+{
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/tghgxi2026-cloud/countdown-music-update@main/app-update/app-5.apk.b64",
+  "apkSha256": "3a810f98fcde934c1251313377823c71faba328e6d3a2c015a8476590a277205",
+  "notes": "加入应用内更新 以后点检查更新就行",
+  "announcement": "",
+  "presetDays": []
+}
