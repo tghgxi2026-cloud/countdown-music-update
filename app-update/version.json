@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://raw.githubusercontent.com/tghgxi2026-cloud/countdown-music-update/main/app-update/app-10.apk.b64",
-  "apkSha256": "997f8edf7ec786169920596229ef0089e41977627b977e9319d2552a4c641fa2",
-  "notes": "歌词换句有淡入上滑动画了 还提前半秒显示 跟唱得更紧 不再慢半拍",
+  "versionCode": 11,
+  "versionName": "2.0",
+  "apkUrl": "https://raw.githubusercontent.com/tghgxi2026-cloud/countdown-music-update/main/app-update/app-11.apk.b64",
+  "apkSha256": "b82063fa758b32e34cac42268323c99bfef588b968983fae19f3fee8306cc906",
+  "notes": "歌词提前太多了 收回来一点 现在等唱完这句再换下一句",
   "announcement": "",
   "presetDays": []
 }
